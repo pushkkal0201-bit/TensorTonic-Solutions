@@ -22,6 +22,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | Problem | Description |
 |---|---|
 | [Implement Adam Optimizer Step](https://www.tensortonic.com/problems/adam-optimizer?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement one vectorized Adam optimizer step in NumPy with first and second moments, bias correction, and elementwise parameter updates. |
+| [Initialize Legal MCTS Edge Statistics](https://www.tensortonic.com/problems/alphago-l03-initialize-edge-statistics?utm_source=github&utm_medium=community&utm_campaign=solutions) | A newly expanded search node receives one edge for every action, but only legal actions receive prior mass. |
 | [Anchor Box Generation](https://www.tensortonic.com/problems/anchor-box-generation?utm_source=github&utm_medium=community&utm_campaign=solutions) | Generate object-detection anchor boxes across a feature grid for every scale and aspect-ratio combination. |
 | [Compute AUC (Area Under ROC)](https://www.tensortonic.com/problems/auc?utm_source=github&utm_medium=community&utm_campaign=solutions) | Calculate binary-classification ROC AUC from false-positive and true-positive rates using trapezoidal integration. |
 | [Implement Dot Product](https://www.tensortonic.com/problems/dot-product?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement the dot product of equal-length numeric vectors by summing element-wise products without library shortcuts. |
